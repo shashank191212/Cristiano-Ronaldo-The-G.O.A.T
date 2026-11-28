@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    text-decoration-color: white;
+    box-sizing: border-box;
+}
+#fav{
+    text-align: center;
+    align-content: center;
+}
+#bio{
+    text-align: left;
+    align-content: left;
+}
+#achievement{
+     text-align: center;
+    align-content: center;
+}
+body {
+  background-repeat: repeat-y;   
+  background-size: 100% auto;
+  background-position: top center;
+}   
+#img-wrapper {
+  float: right;
+  width: 300px;
+  margin-left: 15px;
+  margin-bottom: 10px;
+  background: none;
+  padding:0px;
+  border-radius: 8px;
+}
+#vid{
+    padding:10px;
+    background:none;
+}
+#creds{
+    background:none;
+    margin-bottom: 0px;
+    text-decoration-color: white;
+}
+nav a{
+    color:white;
+    text-align: center;
+    align-content: center;
+}
